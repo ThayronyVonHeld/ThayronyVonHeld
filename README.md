@@ -1,10 +1,9 @@
 <div align="center">
- <h1>
-<strong> Hi! My name is Thayrony Von Held - Welcome to my repository!</strong> 
- </h1>
- 
-**`Back-End Developer (Java & Spring Boot) | REST APIs | SQL`**
-
+  <h1>Thayrony Von Held</h1>
+  <p>
+    Computer Engineering Student @Instituto Superior de Engenharia de Lisboa<br>
+    Electronics Technician | IT Infrastructure & Technical Support
+  </p>
 </div>
 
 <p align="center">
@@ -19,9 +18,18 @@
   </a>
 </p>
 
- *Back-End Developer focused on designing and building scalable systems, APIs, and backend-driven applications. I work primarily with Java and Spring Boot, applying software engineering principles through production-style projects and real-world simulations. I maintain a continuous learning mindset, refining my skills in backend architecture, REST API design, and full stack system development.*
+<div style="text-align: justify;">
+<h2>About Me</h2>
 
-*This repository reflects my progression as a developer, from core fundamentals to applied engineering practices in real-world scenarios.*
+<p>
+  Hi! Welcome to my GitHub.
+
+  I'm an IT professional with four years of experience in infrastructure and technical support, currently pursuing a degree in Computer Engineering. I see software development as more than a career path. It's a way to explore technology, solve problems, experiment with ideas, and keep learning.
+
+  This GitHub is my personal lab, a space where I build applications, explore different technologies, test new concepts, and turn ideas into practical projects.
+  My goal is to bring together my background in electronics and IT infrastructure with my growing knowledge of software engineering to build meaningful, real-world solutions.
+</p>
+</div>
 
  ---
 
